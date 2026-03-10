@@ -29,7 +29,7 @@ A React/Redux frontend for a 90s Music Trivia Quiz platform featuring ChatGPT-st
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/c4sTILLow/QUIZ-5-DATASTALGO.git
    cd frontend_quiz5
    ```
 
@@ -94,42 +94,12 @@ The frontend expects the following backend API endpoints:
 - `npm start` - Run development server
 - `npm build` - Build for production
 - `npm test` - Run tests
-- `npm eject` - Eject from Create React App
 
 ## Environment Variables
 
 | Variable | Description | Default |
 |----------|-------------|---------|
 | `REACT_APP_API_URL` | Backend API base URL | `http://localhost:8000/api/v1` |
-
-## Backend Setup (Django)
-
-Ensure your Django backend has CORS configured:
-
-```python
-# settings.py
-INSTALLED_APPS = [
-    'corsheaders',
-    # ...
-]
-
-MIDDLEWARE = [
-    'corsheaders.middleware.CorsMiddleware',
-    # ...
-]
-
-CORS_ALLOWED_ORIGINS = [
-    "http://localhost:3000",
-]
-```
-
-## Screenshots
-
-The app features:
-- Dark-themed modern UI
-- Sidebar with conversation history
-- Chat interface for quiz interactions
-- User authentication forms
 
 ## License
 
